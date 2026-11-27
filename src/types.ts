@@ -1,5 +1,5 @@
 export type Todo = {
     text: string;
-    id: number;
+    id: string;
     isComplete: boolean;
 }
